@@ -44,33 +44,33 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 
 ### What isn't written down will be forgotten
 
-* [#:~:text=](https://blog.wei-lee.me/posts/tech/2026/11/text-fragments/) (Published: 2 days ago)
+* [14 -&gt; 11](https://blog.wei-lee.me/posts/tech/2026/11/airflow-contributor-rank-14-to-11/) (Published: 1 day ago)
+* [#:~:text=](https://blog.wei-lee.me/posts/tech/2026/11/text-fragments/) (Published: 3 days ago)
 * [スマートカフェ 秋葉原店](https://blog.wei-lee.me/posts/random-thoughts/2026/11/smart-cafe-akihabara/) (Published: 1 week ago)
 * [第二本筆記本也寫完了](https://blog.wei-lee.me/posts/random-thoughts/2026/11/second-notebook-finished/) (Published: 2 weeks ago)
 * [REEDS BOOKSTORE 民權店](https://blog.wei-lee.me/posts/random-thoughts/2026/11/reeds-bookstore-minquan/) (Published: 3 weeks ago)
-* [臺灣華語的技術用語，總要有人用吧](https://blog.wei-lee.me/posts/random-thoughts/2026/10/why-i-use-taiwanese-mandarin-tech-terms/) (Published: 1 month ago)
 
 ### Those things no one cares about
  
- * [手機掉在愛丁堡的公車上](https://travlog.wei-lee.me/posts/travel/2026/11/lost-phone-on-edinburgh-bus) (Published: 5 days ago)
+ * [手機掉在愛丁堡的公車上](https://travlog.wei-lee.me/posts/travel/2026/11/lost-phone-on-edinburgh-bus) (Published: 6 days ago)
  * [再見了，所有的吹奏樂部](https://travlog.wei-lee.me/posts/review/2026/11/hibike-euphonium-final-chapter-part2) (Published: 1 week ago)
  * [最近走過的幾個聖地，2026 年秋](https://travlog.wei-lee.me/posts/travel/2026/11/pilgrimage-map-update-2026-autumn) (Published: 2 weeks ago)
- * [Glasgow Film Theatre](https://travlog.wei-lee.me/posts/travel/2026/11/glasgow-film-theatre) (Published: 3 weeks ago)
+ * [Glasgow Film Theatre](https://travlog.wei-lee.me/posts/travel/2026/11/glasgow-film-theatre) (Published: 4 weeks ago)
  * [雨宮同學](https://travlog.wei-lee.me/posts/review/2026/10/amamiya-san) (Published: 1 month ago)
 
 ## 🖥️ Recently working on
 
 
-1. ❌ Closed PR [#279](https://github.com/pycontw/pycontw-blog/pull/279) in [pycontw/pycontw-blog](https://github.com/pycontw/pycontw-blog)
-2. 🎉 Merged PR [#275](https://github.com/pycontw/pycontw-blog/pull/275) in [pycontw/pycontw-blog](https://github.com/pycontw/pycontw-blog)
-3. 🎉 Merged PR [#276](https://github.com/pycontw/pycontw-blog/pull/276) in [pycontw/pycontw-blog](https://github.com/pycontw/pycontw-blog)
-4. 🗣 Commented on [#202](https://github.com/Lee-W/travlog/issues/202#issuecomment-7239815512) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-5. 🎉 Merged PR [#209](https://github.com/Lee-W/travlog/pull/209) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-6. 💪 Opened PR [#209](https://github.com/Lee-W/travlog/pull/209) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-7. 🎉 Merged PR [#15](https://github.com/Lee-W/ras/pull/15) in [Lee-W/ras](https://github.com/Lee-W/ras)
-8. 💪 Opened PR [#15](https://github.com/Lee-W/ras/pull/15) in [Lee-W/ras](https://github.com/Lee-W/ras)
-9. 🎉 Merged PR [#208](https://github.com/Lee-W/travlog/pull/208) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-10. 💪 Opened PR [#208](https://github.com/Lee-W/travlog/pull/208) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+1. 💪 Opened PR [#77858](https://github.com/apache/airflow/pull/77858) in [apache/airflow](https://github.com/apache/airflow)
+2. 🎉 Merged PR [#77779](https://github.com/apache/airflow/pull/77779) in [apache/airflow](https://github.com/apache/airflow)
+3. 💪 Opened PR [#77779](https://github.com/apache/airflow/pull/77779) in [apache/airflow](https://github.com/apache/airflow)
+4. 🎉 Merged PR [#233](https://github.com/Lee-W/main-blog/pull/233) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+5. 💪 Opened PR [#233](https://github.com/Lee-W/main-blog/pull/233) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+6. 💪 Opened PR [#77776](https://github.com/apache/airflow/pull/77776) in [apache/airflow](https://github.com/apache/airflow)
+7. ℹ️ Labeled PR [#76991](https://github.com/apache/airflow/pull/76991) in [apache/airflow](https://github.com/apache/airflow)
+8. 💪 Opened PR [#77775](https://github.com/apache/airflow/pull/77775) in [apache/airflow](https://github.com/apache/airflow)
+9. ❌ Closed PR [#279](https://github.com/pycontw/pycontw-blog/pull/279) in [pycontw/pycontw-blog](https://github.com/pycontw/pycontw-blog)
+10. 🎉 Merged PR [#275](https://github.com/pycontw/pycontw-blog/pull/275) in [pycontw/pycontw-blog](https://github.com/pycontw/pycontw-blog)
 
 
 ## ⭐ GitHub Stat
