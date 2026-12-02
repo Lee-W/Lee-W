@@ -53,16 +53,16 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 ## 🖥️ Recently working on
 <!-- The activity block below is updated directly in this template by GitHub Actions. -->
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#77858](https://github.com/apache/airflow/pull/77858) in [apache/airflow](https://github.com/apache/airflow)
-2. 🎉 Merged PR [#77779](https://github.com/apache/airflow/pull/77779) in [apache/airflow](https://github.com/apache/airflow)
-3. 💪 Opened PR [#77779](https://github.com/apache/airflow/pull/77779) in [apache/airflow](https://github.com/apache/airflow)
-4. 🎉 Merged PR [#233](https://github.com/Lee-W/main-blog/pull/233) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
-5. 💪 Opened PR [#233](https://github.com/Lee-W/main-blog/pull/233) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
-6. 💪 Opened PR [#77776](https://github.com/apache/airflow/pull/77776) in [apache/airflow](https://github.com/apache/airflow)
-7. ℹ️ Labeled PR [#76991](https://github.com/apache/airflow/pull/76991) in [apache/airflow](https://github.com/apache/airflow)
-8. 💪 Opened PR [#77775](https://github.com/apache/airflow/pull/77775) in [apache/airflow](https://github.com/apache/airflow)
-9. ❌ Closed PR [#279](https://github.com/pycontw/pycontw-blog/pull/279) in [pycontw/pycontw-blog](https://github.com/pycontw/pycontw-blog)
-10. 🎉 Merged PR [#275](https://github.com/pycontw/pycontw-blog/pull/275) in [pycontw/pycontw-blog](https://github.com/pycontw/pycontw-blog)
+1. 🎉 Merged PR [#42](https://github.com/Lee-W/ring/pull/42) in [Lee-W/ring](https://github.com/Lee-W/ring)
+2. 💪 Opened PR [#42](https://github.com/Lee-W/ring/pull/42) in [Lee-W/ring](https://github.com/Lee-W/ring)
+3. 🎉 Merged PR [#41](https://github.com/Lee-W/ring/pull/41) in [Lee-W/ring](https://github.com/Lee-W/ring)
+4. 💪 Opened PR [#41](https://github.com/Lee-W/ring/pull/41) in [Lee-W/ring](https://github.com/Lee-W/ring)
+5. 🎉 Merged PR [#77897](https://github.com/apache/airflow/pull/77897) in [apache/airflow](https://github.com/apache/airflow)
+6. 🎉 Merged PR [#77896](https://github.com/apache/airflow/pull/77896) in [apache/airflow](https://github.com/apache/airflow)
+7. 🎉 Merged PR [#40](https://github.com/Lee-W/ring/pull/40) in [Lee-W/ring](https://github.com/Lee-W/ring)
+8. 💪 Opened PR [#77897](https://github.com/apache/airflow/pull/77897) in [apache/airflow](https://github.com/apache/airflow)
+9. 💪 Opened PR [#77896](https://github.com/apache/airflow/pull/77896) in [apache/airflow](https://github.com/apache/airflow)
+10. 💪 Opened PR [#40](https://github.com/Lee-W/ring/pull/40) in [Lee-W/ring](https://github.com/Lee-W/ring)
 <!--END_SECTION:activity-->
 
 ## ⭐ GitHub Stat
