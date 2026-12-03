@@ -44,33 +44,33 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 
 ### What isn't written down will be forgotten
 
-* [14 -&gt; 11](https://blog.wei-lee.me/posts/tech/2026/11/airflow-contributor-rank-14-to-11/) (Published: 2 days ago)
-* [#:~:text=](https://blog.wei-lee.me/posts/tech/2026/11/text-fragments/) (Published: 4 days ago)
+* [14 -&gt; 11](https://blog.wei-lee.me/posts/tech/2026/11/airflow-contributor-rank-14-to-11/) (Published: 3 days ago)
+* [#:~:text=](https://blog.wei-lee.me/posts/tech/2026/11/text-fragments/) (Published: 5 days ago)
 * [スマートカフェ 秋葉原店](https://blog.wei-lee.me/posts/random-thoughts/2026/11/smart-cafe-akihabara/) (Published: 2 weeks ago)
 * [第二本筆記本也寫完了](https://blog.wei-lee.me/posts/random-thoughts/2026/11/second-notebook-finished/) (Published: 2 weeks ago)
 * [REEDS BOOKSTORE 民權店](https://blog.wei-lee.me/posts/random-thoughts/2026/11/reeds-bookstore-minquan/) (Published: 3 weeks ago)
 
 ### Those things no one cares about
  
+ * [2026 Spotify 年度回顧](https://travlog.wei-lee.me/posts/review/2026/12/2026-spotify-wrapped) (Published: today)
  * [手機掉在愛丁堡的公車上](https://travlog.wei-lee.me/posts/travel/2026/11/lost-phone-on-edinburgh-bus) (Published: 1 week ago)
  * [再見了，所有的吹奏樂部](https://travlog.wei-lee.me/posts/review/2026/11/hibike-euphonium-final-chapter-part2) (Published: 2 weeks ago)
  * [最近走過的幾個聖地，2026 年秋](https://travlog.wei-lee.me/posts/travel/2026/11/pilgrimage-map-update-2026-autumn) (Published: 2 weeks ago)
- * [Glasgow Film Theatre](https://travlog.wei-lee.me/posts/travel/2026/11/glasgow-film-theatre) (Published: 4 weeks ago)
- * [雨宮同學](https://travlog.wei-lee.me/posts/review/2026/10/amamiya-san) (Published: 1 month ago)
+ * [Glasgow Film Theatre](https://travlog.wei-lee.me/posts/travel/2026/11/glasgow-film-theatre) (Published: 1 month ago)
 
 ## 🖥️ Recently working on
 
 
-1. 🎉 Merged PR [#42](https://github.com/Lee-W/ring/pull/42) in [Lee-W/ring](https://github.com/Lee-W/ring)
-2. 💪 Opened PR [#42](https://github.com/Lee-W/ring/pull/42) in [Lee-W/ring](https://github.com/Lee-W/ring)
-3. 🎉 Merged PR [#41](https://github.com/Lee-W/ring/pull/41) in [Lee-W/ring](https://github.com/Lee-W/ring)
-4. 💪 Opened PR [#41](https://github.com/Lee-W/ring/pull/41) in [Lee-W/ring](https://github.com/Lee-W/ring)
-5. 🎉 Merged PR [#77897](https://github.com/apache/airflow/pull/77897) in [apache/airflow](https://github.com/apache/airflow)
-6. 🎉 Merged PR [#77896](https://github.com/apache/airflow/pull/77896) in [apache/airflow](https://github.com/apache/airflow)
-7. 🎉 Merged PR [#40](https://github.com/Lee-W/ring/pull/40) in [Lee-W/ring](https://github.com/Lee-W/ring)
-8. 💪 Opened PR [#77897](https://github.com/apache/airflow/pull/77897) in [apache/airflow](https://github.com/apache/airflow)
-9. 💪 Opened PR [#77896](https://github.com/apache/airflow/pull/77896) in [apache/airflow](https://github.com/apache/airflow)
-10. 💪 Opened PR [#40](https://github.com/Lee-W/ring/pull/40) in [Lee-W/ring](https://github.com/Lee-W/ring)
+1. 🎉 Merged PR [#210](https://github.com/Lee-W/travlog/pull/210) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+2. 🎉 Merged PR [#19](https://github.com/Lee-W/ras/pull/19) in [Lee-W/ras](https://github.com/Lee-W/ras)
+3. 💪 Opened PR [#19](https://github.com/Lee-W/ras/pull/19) in [Lee-W/ras](https://github.com/Lee-W/ras)
+4. 💪 Opened PR [#210](https://github.com/Lee-W/travlog/pull/210) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+5. 🗣 Commented on [#17](https://github.com/Lee-W/ras/pull/17#issuecomment-7379520669) in [Lee-W/ras](https://github.com/Lee-W/ras)
+6. ❌ Closed PR [#17](https://github.com/Lee-W/ras/pull/17) in [Lee-W/ras](https://github.com/Lee-W/ras)
+7. 🎉 Merged PR [#18](https://github.com/Lee-W/ras/pull/18) in [Lee-W/ras](https://github.com/Lee-W/ras)
+8. 💪 Opened PR [#18](https://github.com/Lee-W/ras/pull/18) in [Lee-W/ras](https://github.com/Lee-W/ras)
+9. 💪 Opened PR [#17](https://github.com/Lee-W/ras/pull/17) in [Lee-W/ras](https://github.com/Lee-W/ras)
+10. 💪 Opened PR [#44](https://github.com/Lee-W/ring/pull/44) in [Lee-W/ring](https://github.com/Lee-W/ring)
 
 
 ## ⭐ GitHub Stat
