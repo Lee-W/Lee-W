@@ -53,16 +53,16 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 ## 🖥️ Recently working on
 <!-- The activity block below is updated directly in this template by GitHub Actions. -->
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#78094](https://github.com/apache/airflow/pull/78094) in [apache/airflow](https://github.com/apache/airflow)
-2. 🔒 Closed issue [#38](https://github.com/Lee-W/ring/issues/38) in [Lee-W/ring](https://github.com/Lee-W/ring)
-3. 🎉 Merged PR [#45](https://github.com/Lee-W/ring/pull/45) in [Lee-W/ring](https://github.com/Lee-W/ring)
-4. 💪 Opened PR [#45](https://github.com/Lee-W/ring/pull/45) in [Lee-W/ring](https://github.com/Lee-W/ring)
-5. 🎉 Merged PR [#20](https://github.com/Lee-W/ras/pull/20) in [Lee-W/ras](https://github.com/Lee-W/ras)
-6. 🎉 Merged PR [#44](https://github.com/Lee-W/ring/pull/44) in [Lee-W/ring](https://github.com/Lee-W/ring)
-7. 💪 Opened PR [#20](https://github.com/Lee-W/ras/pull/20) in [Lee-W/ras](https://github.com/Lee-W/ras)
-8. 🎉 Merged PR [#210](https://github.com/Lee-W/travlog/pull/210) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-9. 🎉 Merged PR [#19](https://github.com/Lee-W/ras/pull/19) in [Lee-W/ras](https://github.com/Lee-W/ras)
-10. 💪 Opened PR [#19](https://github.com/Lee-W/ras/pull/19) in [Lee-W/ras](https://github.com/Lee-W/ras)
+1. ❌ Closed PR [#213](https://github.com/Lee-W/travlog/pull/213) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+2. 🗣 Commented on [#213](https://github.com/Lee-W/travlog/pull/213#issuecomment-7451080797) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+3. ❌ Closed PR [#212](https://github.com/Lee-W/travlog/pull/212) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+4. 🗣 Commented on [#212](https://github.com/Lee-W/travlog/pull/212#issuecomment-7451080120) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+5. ❌ Closed PR [#211](https://github.com/Lee-W/travlog/pull/211) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+6. 🗣 Commented on [#211](https://github.com/Lee-W/travlog/pull/211#issuecomment-7451079366) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+7. ℹ️ Labeled PR [#214](https://github.com/Lee-W/travlog/pull/214) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+8. 💪 Opened PR [#214](https://github.com/Lee-W/travlog/pull/214) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+9. 🎉 Merged PR [#238](https://github.com/Lee-W/main-blog/pull/238) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+10. ❌ Closed PR [#237](https://github.com/Lee-W/main-blog/pull/237) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
 <!--END_SECTION:activity-->
 
 ## ⭐ GitHub Stat
