@@ -44,33 +44,33 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 
 ### What isn't written down will be forgotten
 
-* [14 -&gt; 11](https://blog.wei-lee.me/posts/tech/2026/11/airflow-contributor-rank-14-to-11/) (Published: 6 days ago)
+* [Airflow 整合套件那幾個 Common 的，真的這麼 Common 嗎？](https://blog.wei-lee.me/posts/tech/2026/12/airflow-common-provider-naming/) (Published: 1 day ago)
+* [14 -&gt; 11](https://blog.wei-lee.me/posts/tech/2026/11/airflow-contributor-rank-14-to-11/) (Published: 1 week ago)
 * [#:~:text=](https://blog.wei-lee.me/posts/tech/2026/11/text-fragments/) (Published: 1 week ago)
 * [スマートカフェ 秋葉原店](https://blog.wei-lee.me/posts/random-thoughts/2026/11/smart-cafe-akihabara/) (Published: 2 weeks ago)
 * [第二本筆記本也寫完了](https://blog.wei-lee.me/posts/random-thoughts/2026/11/second-notebook-finished/) (Published: 3 weeks ago)
-* [REEDS BOOKSTORE 民權店](https://blog.wei-lee.me/posts/random-thoughts/2026/11/reeds-bookstore-minquan/) (Published: 4 weeks ago)
 
 ### Those things no one cares about
  
- * [2026 Spotify 年度回顧](https://travlog.wei-lee.me/posts/review/2026/12/2026-spotify-wrapped) (Published: 3 days ago)
+ * [2026 去過的幾間電影院](https://travlog.wei-lee.me/posts/review/2026/12/theaters-update-2026) (Published: today)
+ * [2026 Spotify 年度回顧](https://travlog.wei-lee.me/posts/review/2026/12/2026-spotify-wrapped) (Published: 4 days ago)
  * [手機掉在愛丁堡的公車上](https://travlog.wei-lee.me/posts/travel/2026/11/lost-phone-on-edinburgh-bus) (Published: 1 week ago)
  * [再見了，所有的吹奏樂部](https://travlog.wei-lee.me/posts/review/2026/11/hibike-euphonium-final-chapter-part2) (Published: 2 weeks ago)
  * [最近走過的幾個聖地，2026 年秋](https://travlog.wei-lee.me/posts/travel/2026/11/pilgrimage-map-update-2026-autumn) (Published: 3 weeks ago)
- * [Glasgow Film Theatre](https://travlog.wei-lee.me/posts/travel/2026/11/glasgow-film-theatre) (Published: 1 month ago)
 
 ## 🖥️ Recently working on
 
 
-1. ❌ Closed PR [#213](https://github.com/Lee-W/travlog/pull/213) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-2. 🗣 Commented on [#213](https://github.com/Lee-W/travlog/pull/213#issuecomment-7451080797) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-3. ❌ Closed PR [#212](https://github.com/Lee-W/travlog/pull/212) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-4. 🗣 Commented on [#212](https://github.com/Lee-W/travlog/pull/212#issuecomment-7451080120) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-5. ❌ Closed PR [#211](https://github.com/Lee-W/travlog/pull/211) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-6. 🗣 Commented on [#211](https://github.com/Lee-W/travlog/pull/211#issuecomment-7451079366) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-7. ℹ️ Labeled PR [#214](https://github.com/Lee-W/travlog/pull/214) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-8. 💪 Opened PR [#214](https://github.com/Lee-W/travlog/pull/214) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-9. 🎉 Merged PR [#238](https://github.com/Lee-W/main-blog/pull/238) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
-10. ❌ Closed PR [#237](https://github.com/Lee-W/main-blog/pull/237) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+1. 💪 Opened PR [#240](https://github.com/Lee-W/main-blog/pull/240) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+2. 🗣 Commented on [#232](https://github.com/Lee-W/main-blog/issues/232#issuecomment-7469945306) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+3. 🎉 Merged PR [#217](https://github.com/Lee-W/travlog/pull/217) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+4. 💪 Opened PR [#217](https://github.com/Lee-W/travlog/pull/217) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+5. 🎉 Merged PR [#216](https://github.com/Lee-W/travlog/pull/216) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+6. 💪 Opened PR [#216](https://github.com/Lee-W/travlog/pull/216) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+7. 🎉 Merged PR [#239](https://github.com/Lee-W/main-blog/pull/239) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+8. 💪 Opened PR [#239](https://github.com/Lee-W/main-blog/pull/239) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+9. 🎉 Merged PR [#78270](https://github.com/apache/airflow/pull/78270) in [apache/airflow](https://github.com/apache/airflow)
+10. ℹ️ Labeled PR [#78270](https://github.com/apache/airflow/pull/78270) in [apache/airflow](https://github.com/apache/airflow)
 
 
 ## ⭐ GitHub Stat
