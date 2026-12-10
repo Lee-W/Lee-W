@@ -44,7 +44,7 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 
 ### What isn't written down will be forgotten
 
-* [Airflow 整合套件那幾個 Common 的，真的這麼 Common 嗎？](https://blog.wei-lee.me/posts/tech/2026/12/airflow-common-provider-naming/) (Published: 3 days ago)
+* [Airflow 整合套件那幾個 Common 的，真的這麼 Common 嗎？](https://blog.wei-lee.me/posts/tech/2026/12/airflow-common-provider-naming/) (Published: 4 days ago)
 * [14 -&gt; 11](https://blog.wei-lee.me/posts/tech/2026/11/airflow-contributor-rank-14-to-11/) (Published: 1 week ago)
 * [#:~:text=](https://blog.wei-lee.me/posts/tech/2026/11/text-fragments/) (Published: 1 week ago)
 * [スマートカフェ 秋葉原店](https://blog.wei-lee.me/posts/random-thoughts/2026/11/smart-cafe-akihabara/) (Published: 3 weeks ago)
@@ -52,8 +52,8 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 
 ### Those things no one cares about
  
- * [2026 去過的幾間電影院](https://travlog.wei-lee.me/posts/review/2026/12/theaters-update-2026) (Published: 2 days ago)
- * [2026 Spotify 年度回顧](https://travlog.wei-lee.me/posts/review/2026/12/2026-spotify-wrapped) (Published: 6 days ago)
+ * [2026 去過的幾間電影院](https://travlog.wei-lee.me/posts/review/2026/12/theaters-update-2026) (Published: 3 days ago)
+ * [2026 Spotify 年度回顧](https://travlog.wei-lee.me/posts/review/2026/12/2026-spotify-wrapped) (Published: 1 week ago)
  * [手機掉在愛丁堡的公車上](https://travlog.wei-lee.me/posts/travel/2026/11/lost-phone-on-edinburgh-bus) (Published: 2 weeks ago)
  * [再見了，所有的吹奏樂部](https://travlog.wei-lee.me/posts/review/2026/11/hibike-euphonium-final-chapter-part2) (Published: 3 weeks ago)
  * [最近走過的幾個聖地，2026 年秋](https://travlog.wei-lee.me/posts/travel/2026/11/pilgrimage-map-update-2026-autumn) (Published: 3 weeks ago)
@@ -61,15 +61,15 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 ## 🖥️ Recently working on
 
 
-1. 🎉 Merged PR [#241](https://github.com/Lee-W/main-blog/pull/241) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
-2. 💪 Opened PR [#241](https://github.com/Lee-W/main-blog/pull/241) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
-3. 🗣 Commented on [#77638](https://github.com/apache/airflow/pull/77638#issuecomment-7510938798) in [apache/airflow](https://github.com/apache/airflow)
-4. 💪 Opened PR [#217](https://github.com/Lee-W/travlog/pull/217) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-5. 🎉 Merged PR [#216](https://github.com/Lee-W/travlog/pull/216) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-6. 💪 Opened PR [#216](https://github.com/Lee-W/travlog/pull/216) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-7. 🎉 Merged PR [#239](https://github.com/Lee-W/main-blog/pull/239) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
-8. 💪 Opened PR [#239](https://github.com/Lee-W/main-blog/pull/239) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
-9. 🎉 Merged PR [#78270](https://github.com/apache/airflow/pull/78270) in [apache/airflow](https://github.com/apache/airflow)
+1. 🎉 Merged PR [#78615](https://github.com/apache/airflow/pull/78615) in [apache/airflow](https://github.com/apache/airflow)
+2. 🎉 Merged PR [#78614](https://github.com/apache/airflow/pull/78614) in [apache/airflow](https://github.com/apache/airflow)
+3. 💪 Opened PR [#78615](https://github.com/apache/airflow/pull/78615) in [apache/airflow](https://github.com/apache/airflow)
+4. 💪 Opened PR [#78614](https://github.com/apache/airflow/pull/78614) in [apache/airflow](https://github.com/apache/airflow)
+5. 💪 Opened PR [#78608](https://github.com/apache/airflow/pull/78608) in [apache/airflow](https://github.com/apache/airflow)
+6. 🗣 Commented on [#77759](https://github.com/apache/airflow/pull/77759#issuecomment-7579912795) in [apache/airflow](https://github.com/apache/airflow)
+7. 🎉 Merged PR [#241](https://github.com/Lee-W/main-blog/pull/241) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+8. 💪 Opened PR [#241](https://github.com/Lee-W/main-blog/pull/241) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+9. 🗣 Commented on [#77638](https://github.com/apache/airflow/pull/77638#issuecomment-7510938798) in [apache/airflow](https://github.com/apache/airflow)
 10. ℹ️ Labeled PR [#78270](https://github.com/apache/airflow/pull/78270) in [apache/airflow](https://github.com/apache/airflow)
 
 
