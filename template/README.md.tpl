@@ -53,16 +53,16 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 ## 🖥️ Recently working on
 <!-- The activity block below is updated directly in this template by GitHub Actions. -->
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#247](https://github.com/Lee-W/main-blog/pull/247) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
-2. 💪 Opened PR [#247](https://github.com/Lee-W/main-blog/pull/247) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
-3. 🎉 Merged PR [#223](https://github.com/Lee-W/travlog/pull/223) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-4. 🎉 Merged PR [#222](https://github.com/Lee-W/travlog/pull/222) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-5. 💪 Opened PR [#223](https://github.com/Lee-W/travlog/pull/223) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-6. 🚀 Published release [0.11.0](https://github.com/Lee-W/pelican-tabular/releases/tag/0.11.0) in [Lee-W/pelican-tabular](https://github.com/Lee-W/pelican-tabular)
-7. 🎉 Merged PR [#12](https://github.com/Lee-W/pelican-tabular/pull/12) in [Lee-W/pelican-tabular](https://github.com/Lee-W/pelican-tabular)
-8. 💪 Opened PR [#12](https://github.com/Lee-W/pelican-tabular/pull/12) in [Lee-W/pelican-tabular](https://github.com/Lee-W/pelican-tabular)
-9. 💪 Opened PR [#222](https://github.com/Lee-W/travlog/pull/222) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-10. 🎉 Merged PR [#22](https://github.com/Lee-W/ras/pull/22) in [Lee-W/ras](https://github.com/Lee-W/ras)
+1. 🗣 Commented on [#224](https://github.com/Lee-W/travlog/issues/224#issuecomment-7753776555) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+2. 🎉 Merged PR [#247](https://github.com/Lee-W/main-blog/pull/247) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+3. 💪 Opened PR [#247](https://github.com/Lee-W/main-blog/pull/247) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+4. 🎉 Merged PR [#223](https://github.com/Lee-W/travlog/pull/223) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+5. 🎉 Merged PR [#222](https://github.com/Lee-W/travlog/pull/222) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+6. 💪 Opened PR [#223](https://github.com/Lee-W/travlog/pull/223) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+7. 🚀 Published release [0.11.0](https://github.com/Lee-W/pelican-tabular/releases/tag/0.11.0) in [Lee-W/pelican-tabular](https://github.com/Lee-W/pelican-tabular)
+8. 🎉 Merged PR [#12](https://github.com/Lee-W/pelican-tabular/pull/12) in [Lee-W/pelican-tabular](https://github.com/Lee-W/pelican-tabular)
+9. 💪 Opened PR [#12](https://github.com/Lee-W/pelican-tabular/pull/12) in [Lee-W/pelican-tabular](https://github.com/Lee-W/pelican-tabular)
+10. 💪 Opened PR [#222](https://github.com/Lee-W/travlog/pull/222) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
 <!--END_SECTION:activity-->
 
 ## ⭐ GitHub Stat
