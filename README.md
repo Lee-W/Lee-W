@@ -44,7 +44,7 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 
 ### What isn't written down will be forgotten
 
-* [牛奶？乳飲料？](https://blog.wei-lee.me/posts/random-thoughts/2026/12/til-japanese-milk-carton-notch/) (Published: 1 day ago)
+* [牛奶？乳飲料？](https://blog.wei-lee.me/posts/random-thoughts/2026/12/til-japanese-milk-carton-notch/) (Published: 2 days ago)
 * [Airflow 整合套件那幾個 Common 的，真的這麼 Common 嗎？](https://blog.wei-lee.me/posts/tech/2026/12/airflow-common-provider-naming/) (Published: 1 week ago)
 * [14 -&gt; 11](https://blog.wei-lee.me/posts/tech/2026/11/airflow-contributor-rank-14-to-11/) (Published: 2 weeks ago)
 * [#:~:text=](https://blog.wei-lee.me/posts/tech/2026/11/text-fragments/) (Published: 2 weeks ago)
@@ -52,9 +52,9 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 
 ### Those things no one cares about
  
- * [Ha Noi Pho](https://travlog.wei-lee.me/posts/review/2026/12/ha-noi-pho-glasgow) (Published: 1 day ago)
+ * [Ha Noi Pho](https://travlog.wei-lee.me/posts/review/2026/12/ha-noi-pho-glasgow) (Published: 2 days ago)
  * [2026 去過的幾間電影院](https://travlog.wei-lee.me/posts/review/2026/12/theaters-update-2026) (Published: 1 week ago)
- * [2026 Spotify 年度回顧](https://travlog.wei-lee.me/posts/review/2026/12/2026-spotify-wrapped) (Published: 1 week ago)
+ * [2026 Spotify 年度回顧](https://travlog.wei-lee.me/posts/review/2026/12/2026-spotify-wrapped) (Published: 2 weeks ago)
  * [手機掉在愛丁堡的公車上](https://travlog.wei-lee.me/posts/travel/2026/11/lost-phone-on-edinburgh-bus) (Published: 3 weeks ago)
  * [再見了，所有的吹奏樂部](https://travlog.wei-lee.me/posts/review/2026/11/hibike-euphonium-final-chapter-part2) (Published: 4 weeks ago)
 
