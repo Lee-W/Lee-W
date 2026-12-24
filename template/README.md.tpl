@@ -53,15 +53,15 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 ## 🖥️ Recently working on
 <!-- The activity block below is updated directly in this template by GitHub Actions. -->
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#79572](https://github.com/apache/airflow/pull/79572) in [apache/airflow](https://github.com/apache/airflow)
-2. 🎉 Merged PR [#79573](https://github.com/apache/airflow/pull/79573) in [apache/airflow](https://github.com/apache/airflow)
-3. 🎉 Merged PR [#79574](https://github.com/apache/airflow/pull/79574) in [apache/airflow](https://github.com/apache/airflow)
-4. 🎉 Merged PR [#77775](https://github.com/apache/airflow/pull/77775) in [apache/airflow](https://github.com/apache/airflow)
-5. 🎉 Merged PR [#74488](https://github.com/apache/airflow/pull/74488) in [apache/airflow](https://github.com/apache/airflow)
-6. 🎉 Merged PR [#77588](https://github.com/apache/airflow/pull/77588) in [apache/airflow](https://github.com/apache/airflow)
-7. 🎉 Merged PR [#79333](https://github.com/apache/airflow/pull/79333) in [apache/airflow](https://github.com/apache/airflow)
-8. 🎉 Merged PR [#78344](https://github.com/apache/airflow/pull/78344) in [apache/airflow](https://github.com/apache/airflow)
-9. ❌ Closed PR [#3](https://github.com/Lee-W/mybibliotheca/pull/3) in [Lee-W/mybibliotheca](https://github.com/Lee-W/mybibliotheca)
+1. 💪 Opened PR [#79742](https://github.com/apache/airflow/pull/79742) in [apache/airflow](https://github.com/apache/airflow)
+2. 💪 Opened PR [#79740](https://github.com/apache/airflow/pull/79740) in [apache/airflow](https://github.com/apache/airflow)
+3. 🎉 Merged PR [#79669](https://github.com/apache/airflow/pull/79669) in [apache/airflow](https://github.com/apache/airflow)
+4. 💪 Opened PR [#79671](https://github.com/apache/airflow/pull/79671) in [apache/airflow](https://github.com/apache/airflow)
+5. 💪 Opened PR [#79670](https://github.com/apache/airflow/pull/79670) in [apache/airflow](https://github.com/apache/airflow)
+6. 💪 Opened PR [#79669](https://github.com/apache/airflow/pull/79669) in [apache/airflow](https://github.com/apache/airflow)
+7. 🔒 Closed issue [#76229](https://github.com/apache/airflow/issues/76229) in [apache/airflow](https://github.com/apache/airflow)
+8. 🗣 Commented on [#79336](https://github.com/apache/airflow/pull/79336#issuecomment-7987931441) in [apache/airflow](https://github.com/apache/airflow)
+9. 🎉 Merged PR [#79337](https://github.com/apache/airflow/pull/79337) in [apache/airflow](https://github.com/apache/airflow)
 10. ❌ Closed PR [#3](https://github.com/Lee-W/commitizen/pull/3) in [Lee-W/commitizen](https://github.com/Lee-W/commitizen)
 <!--END_SECTION:activity-->
 
