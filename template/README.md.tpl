@@ -53,7 +53,7 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 ## 🖥️ Recently working on
 <!-- The activity block below is updated directly in this template by GitHub Actions. -->
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#79751](https://github.com/apache/airflow/pull/79751) in [apache/airflow](https://github.com/apache/airflow)
+1. 💪 Opened PR [#237](https://github.com/Lee-W/travlog/pull/237) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
 2. 🎉 Merged PR [#109](https://github.com/opensource4you/readme/pull/109) in [opensource4you/readme](https://github.com/opensource4you/readme)
 3. 💪 Opened PR [#109](https://github.com/opensource4you/readme/pull/109) in [opensource4you/readme](https://github.com/opensource4you/readme)
 4. 🗣 Commented on [#79768](https://github.com/apache/airflow/pull/79768#issuecomment-8028819787) in [apache/airflow](https://github.com/apache/airflow)
