@@ -44,24 +44,24 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 
 ### What isn't written down will be forgotten
 
-* [那伊豆大島呢？](https://blog.wei-lee.me/posts/random-thoughts/2026/12/til-izu-oshima/) (Published: 6 days ago)
+* [那伊豆大島呢？](https://blog.wei-lee.me/posts/random-thoughts/2026/12/til-izu-oshima/) (Published: 1 week ago)
 * [牛奶？乳飲料？](https://blog.wei-lee.me/posts/random-thoughts/2026/12/til-japanese-milk-carton-notch/) (Published: 1 week ago)
 * [Airflow 整合套件那幾個 Common 的，真的這麼 Common 嗎？](https://blog.wei-lee.me/posts/tech/2026/12/airflow-common-provider-naming/) (Published: 2 weeks ago)
 * [14 -&gt; 11](https://blog.wei-lee.me/posts/tech/2026/11/airflow-contributor-rank-14-to-11/) (Published: 3 weeks ago)
-* [スマートカフェ 秋葉原店](https://blog.wei-lee.me/posts/random-thoughts/2026/11/smart-cafe-akihabara/) (Published: 1 month ago)
+* [#:~:text=](https://blog.wei-lee.me/posts/tech/2026/11/text-fragments/) (Published: 4 weeks ago)
 
 ### Those things no one cares about
  
+ * [Merry Christmas](https://travlog.wei-lee.me/posts/review/2026/12/merry-christmas) (Published: 1 day ago)
  * [Ha Noi Pho](https://travlog.wei-lee.me/posts/review/2026/12/ha-noi-pho-glasgow) (Published: 1 week ago)
  * [2026 去過的幾間電影院](https://travlog.wei-lee.me/posts/review/2026/12/theaters-update-2026) (Published: 2 weeks ago)
  * [2026 Spotify 年度回顧](https://travlog.wei-lee.me/posts/review/2026/12/2026-spotify-wrapped) (Published: 3 weeks ago)
  * [手機掉在愛丁堡的公車上](https://travlog.wei-lee.me/posts/travel/2026/11/lost-phone-on-edinburgh-bus) (Published: 1 month ago)
- * [再見了，所有的吹奏樂部](https://travlog.wei-lee.me/posts/review/2026/11/hibike-euphonium-final-chapter-part2) (Published: 1 month ago)
 
 ## 🖥️ Recently working on
 
 
-1. 🎉 Merged PR [#79751](https://github.com/apache/airflow/pull/79751) in [apache/airflow](https://github.com/apache/airflow)
+1. 💪 Opened PR [#237](https://github.com/Lee-W/travlog/pull/237) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
 2. 🎉 Merged PR [#109](https://github.com/opensource4you/readme/pull/109) in [opensource4you/readme](https://github.com/opensource4you/readme)
 3. 💪 Opened PR [#109](https://github.com/opensource4you/readme/pull/109) in [opensource4you/readme](https://github.com/opensource4you/readme)
 4. 🗣 Commented on [#79768](https://github.com/apache/airflow/pull/79768#issuecomment-8028819787) in [apache/airflow](https://github.com/apache/airflow)
