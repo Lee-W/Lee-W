@@ -1,19 +1,19 @@
 {
   "tech": [
     {
+      "title": "自由溫室",
+      "url": "https://blog.wei-lee.me/posts/random-thoughts/2026/12/liberbox-coffee/",
+      "date": "2026-12-28"
+    },
+    {
+      "title": "不必獨自面對相同的困難：OCF 與 PyCon Taiwan",
+      "url": "https://blog.wei-lee.me/posts/tech/2026/12/ocf-and-pycon-taiwan/",
+      "date": "2026-12-27"
+    },
+    {
       "title": "那伊豆大島呢？",
       "url": "https://blog.wei-lee.me/posts/random-thoughts/2026/12/til-izu-oshima/",
       "date": "2026-12-20"
-    },
-    {
-      "title": "牛奶？乳飲料？",
-      "url": "https://blog.wei-lee.me/posts/random-thoughts/2026/12/til-japanese-milk-carton-notch/",
-      "date": "2026-12-15"
-    },
-    {
-      "title": "Airflow 整合套件那幾個 Common 的，真的這麼 Common 嗎？",
-      "url": "https://blog.wei-lee.me/posts/tech/2026/12/airflow-common-provider-naming/",
-      "date": "2026-12-07"
     }
   ],
   "life": [
