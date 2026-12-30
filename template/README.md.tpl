@@ -53,16 +53,16 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 ## 🖥️ Recently working on
 <!-- The activity block below is updated directly in this template by GitHub Actions. -->
 <!--START_SECTION:activity-->
-1. 💪 Opened PR [#80113](https://github.com/apache/airflow/pull/80113) in [apache/airflow](https://github.com/apache/airflow)
-2. 💪 Opened PR [#80112](https://github.com/apache/airflow/pull/80112) in [apache/airflow](https://github.com/apache/airflow)
-3. 💪 Opened PR [#80111](https://github.com/apache/airflow/pull/80111) in [apache/airflow](https://github.com/apache/airflow)
-4. 💪 Opened PR [#80106](https://github.com/apache/airflow/pull/80106) in [apache/airflow](https://github.com/apache/airflow)
-5. 💪 Opened PR [#80103](https://github.com/apache/airflow/pull/80103) in [apache/airflow](https://github.com/apache/airflow)
-6. 🎉 Merged PR [#265](https://github.com/Lee-W/main-blog/pull/265) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
-7. 🗣 Commented on [#79805](https://github.com/apache/airflow/pull/79805#issuecomment-8150502633) in [apache/airflow](https://github.com/apache/airflow)
-8. 🎉 Merged PR [#239](https://github.com/Lee-W/travlog/pull/239) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
-9. 🎉 Merged PR [#266](https://github.com/Lee-W/main-blog/pull/266) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
-10. 💪 Opened PR [#239](https://github.com/Lee-W/travlog/pull/239) in [Lee-W/travlog](https://github.com/Lee-W/travlog)
+1. 🎉 Merged PR [#80121](https://github.com/apache/airflow/pull/80121) in [apache/airflow](https://github.com/apache/airflow)
+2. 🗣 Commented on [#76980](https://github.com/apache/airflow/pull/76980#issuecomment-8176271981) in [apache/airflow](https://github.com/apache/airflow)
+3. 🎉 Merged PR [#80111](https://github.com/apache/airflow/pull/80111) in [apache/airflow](https://github.com/apache/airflow)
+4. 💪 Opened PR [#80121](https://github.com/apache/airflow/pull/80121) in [apache/airflow](https://github.com/apache/airflow)
+5. 💪 Opened PR [#80113](https://github.com/apache/airflow/pull/80113) in [apache/airflow](https://github.com/apache/airflow)
+6. 💪 Opened PR [#80112](https://github.com/apache/airflow/pull/80112) in [apache/airflow](https://github.com/apache/airflow)
+7. 💪 Opened PR [#80111](https://github.com/apache/airflow/pull/80111) in [apache/airflow](https://github.com/apache/airflow)
+8. 💪 Opened PR [#80106](https://github.com/apache/airflow/pull/80106) in [apache/airflow](https://github.com/apache/airflow)
+9. 💪 Opened PR [#80103](https://github.com/apache/airflow/pull/80103) in [apache/airflow](https://github.com/apache/airflow)
+10. 🎉 Merged PR [#265](https://github.com/Lee-W/main-blog/pull/265) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
 <!--END_SECTION:activity-->
 
 ## ⭐ GitHub Stat
