@@ -44,33 +44,33 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 
 ### What isn't written down will be forgotten
 
-* [孤獨一人的聖誕節](https://blog.wei-lee.me/posts/random-thoughts/2026/12/christmas-alone/) (Published: 2 days ago)
-* [自由溫室](https://blog.wei-lee.me/posts/random-thoughts/2026/12/liberbox-coffee/) (Published: 2 days ago)
-* [不必獨自面對相同的困難：OCF 與 PyCon Taiwan](https://blog.wei-lee.me/posts/tech/2026/12/ocf-and-pycon-taiwan/) (Published: 3 days ago)
+* [2026 年度 AI 回顧](https://blog.wei-lee.me/posts/random-thoughts/2026/12/2026-annual-review/) (Published: today)
+* [孤獨一人的聖誕節](https://blog.wei-lee.me/posts/random-thoughts/2026/12/christmas-alone/) (Published: 3 days ago)
+* [自由溫室](https://blog.wei-lee.me/posts/random-thoughts/2026/12/liberbox-coffee/) (Published: 3 days ago)
+* [不必獨自面對相同的困難：OCF 與 PyCon Taiwan](https://blog.wei-lee.me/posts/tech/2026/12/ocf-and-pycon-taiwan/) (Published: 4 days ago)
 * [那伊豆大島呢？](https://blog.wei-lee.me/posts/random-thoughts/2026/12/til-izu-oshima/) (Published: 1 week ago)
-* [牛奶？乳飲料？](https://blog.wei-lee.me/posts/random-thoughts/2026/12/til-japanese-milk-carton-notch/) (Published: 2 weeks ago)
 
 ### Those things no one cares about
  
- * [最近走過的幾個聖地，2026 年冬](https://travlog.wei-lee.me/posts/travel/2026/12/pilgrimage-map-update-2026-winter) (Published: 3 days ago)
- * [Merry Christmas](https://travlog.wei-lee.me/posts/review/2026/12/merry-christmas) (Published: 5 days ago)
+ * [最近走過的幾個聖地，2026 年冬](https://travlog.wei-lee.me/posts/travel/2026/12/pilgrimage-map-update-2026-winter) (Published: 4 days ago)
+ * [Merry Christmas](https://travlog.wei-lee.me/posts/review/2026/12/merry-christmas) (Published: 6 days ago)
  * [Ha Noi Pho](https://travlog.wei-lee.me/posts/review/2026/12/ha-noi-pho-glasgow) (Published: 2 weeks ago)
  * [2026 去過的幾間電影院](https://travlog.wei-lee.me/posts/review/2026/12/theaters-update-2026) (Published: 3 weeks ago)
- * [2026 Spotify 年度回顧](https://travlog.wei-lee.me/posts/review/2026/12/2026-spotify-wrapped) (Published: 3 weeks ago)
+ * [2026 Spotify 年度回顧](https://travlog.wei-lee.me/posts/review/2026/12/2026-spotify-wrapped) (Published: 4 weeks ago)
 
 ## 🖥️ Recently working on
 
 
-1. 🎉 Merged PR [#80121](https://github.com/apache/airflow/pull/80121) in [apache/airflow](https://github.com/apache/airflow)
-2. 🗣 Commented on [#76980](https://github.com/apache/airflow/pull/76980#issuecomment-8176271981) in [apache/airflow](https://github.com/apache/airflow)
-3. 🎉 Merged PR [#80111](https://github.com/apache/airflow/pull/80111) in [apache/airflow](https://github.com/apache/airflow)
-4. 💪 Opened PR [#80121](https://github.com/apache/airflow/pull/80121) in [apache/airflow](https://github.com/apache/airflow)
-5. 💪 Opened PR [#80113](https://github.com/apache/airflow/pull/80113) in [apache/airflow](https://github.com/apache/airflow)
-6. 💪 Opened PR [#80112](https://github.com/apache/airflow/pull/80112) in [apache/airflow](https://github.com/apache/airflow)
-7. 💪 Opened PR [#80111](https://github.com/apache/airflow/pull/80111) in [apache/airflow](https://github.com/apache/airflow)
-8. 💪 Opened PR [#80106](https://github.com/apache/airflow/pull/80106) in [apache/airflow](https://github.com/apache/airflow)
-9. 💪 Opened PR [#80103](https://github.com/apache/airflow/pull/80103) in [apache/airflow](https://github.com/apache/airflow)
-10. 🎉 Merged PR [#265](https://github.com/Lee-W/main-blog/pull/265) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+1. 🎉 Merged PR [#268](https://github.com/Lee-W/main-blog/pull/268) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+2. 💪 Opened PR [#268](https://github.com/Lee-W/main-blog/pull/268) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+3. 💪 Opened PR [#80244](https://github.com/apache/airflow/pull/80244) in [apache/airflow](https://github.com/apache/airflow)
+4. 💪 Opened PR [#80243](https://github.com/apache/airflow/pull/80243) in [apache/airflow](https://github.com/apache/airflow)
+5. 🎉 Merged PR [#80112](https://github.com/apache/airflow/pull/80112) in [apache/airflow](https://github.com/apache/airflow)
+6. 🎉 Merged PR [#80106](https://github.com/apache/airflow/pull/80106) in [apache/airflow](https://github.com/apache/airflow)
+7. 🎉 Merged PR [#80103](https://github.com/apache/airflow/pull/80103) in [apache/airflow](https://github.com/apache/airflow)
+8. 🎉 Merged PR [#79998](https://github.com/apache/airflow/pull/79998) in [apache/airflow](https://github.com/apache/airflow)
+9. 🎉 Merged PR [#80001](https://github.com/apache/airflow/pull/80001) in [apache/airflow](https://github.com/apache/airflow)
+10. 🎉 Merged PR [#79997](https://github.com/apache/airflow/pull/79997) in [apache/airflow](https://github.com/apache/airflow)
 
 
 ## ⭐ GitHub Stat
