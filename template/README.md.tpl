@@ -53,12 +53,12 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 ## 🖥️ Recently working on
 <!-- The activity block below is updated directly in this template by GitHub Actions. -->
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#268](https://github.com/Lee-W/main-blog/pull/268) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
-2. 💪 Opened PR [#268](https://github.com/Lee-W/main-blog/pull/268) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
-3. 💪 Opened PR [#80244](https://github.com/apache/airflow/pull/80244) in [apache/airflow](https://github.com/apache/airflow)
-4. 💪 Opened PR [#80243](https://github.com/apache/airflow/pull/80243) in [apache/airflow](https://github.com/apache/airflow)
-5. 🎉 Merged PR [#80112](https://github.com/apache/airflow/pull/80112) in [apache/airflow](https://github.com/apache/airflow)
-6. 🎉 Merged PR [#80106](https://github.com/apache/airflow/pull/80106) in [apache/airflow](https://github.com/apache/airflow)
+1. 🎉 Merged PR [#79578](https://github.com/apache/airflow/pull/79578) in [apache/airflow](https://github.com/apache/airflow)
+2. 🎉 Merged PR [#268](https://github.com/Lee-W/main-blog/pull/268) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+3. 💪 Opened PR [#268](https://github.com/Lee-W/main-blog/pull/268) in [Lee-W/main-blog](https://github.com/Lee-W/main-blog)
+4. 💪 Opened PR [#80244](https://github.com/apache/airflow/pull/80244) in [apache/airflow](https://github.com/apache/airflow)
+5. 💪 Opened PR [#80243](https://github.com/apache/airflow/pull/80243) in [apache/airflow](https://github.com/apache/airflow)
+6. 🎉 Merged PR [#80112](https://github.com/apache/airflow/pull/80112) in [apache/airflow](https://github.com/apache/airflow)
 7. 🎉 Merged PR [#80103](https://github.com/apache/airflow/pull/80103) in [apache/airflow](https://github.com/apache/airflow)
 8. 🎉 Merged PR [#79998](https://github.com/apache/airflow/pull/79998) in [apache/airflow](https://github.com/apache/airflow)
 9. 🎉 Merged PR [#80001](https://github.com/apache/airflow/pull/80001) in [apache/airflow](https://github.com/apache/airflow)
