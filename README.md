@@ -44,19 +44,19 @@ PyCon Taiwan 🇹🇼, PyCon US 🇺🇸, PyCon JP 🇯🇵, PyCon CA 🇨🇦, 
 
 ### What isn't written down will be forgotten
 
-* [2026 年度 AI 回顧](https://blog.wei-lee.me/posts/random-thoughts/2026/12/2026-annual-review/) (Published: 1 day ago)
-* [孤獨一人的聖誕節](https://blog.wei-lee.me/posts/random-thoughts/2026/12/christmas-alone/) (Published: 4 days ago)
-* [自由溫室](https://blog.wei-lee.me/posts/random-thoughts/2026/12/liberbox-coffee/) (Published: 4 days ago)
-* [不必獨自面對相同的困難：OCF 與 PyCon Taiwan](https://blog.wei-lee.me/posts/tech/2026/12/ocf-and-pycon-taiwan/) (Published: 5 days ago)
-* [那伊豆大島呢？](https://blog.wei-lee.me/posts/random-thoughts/2026/12/til-izu-oshima/) (Published: 1 week ago)
+* [2026 年度 AI 回顧](https://blog.wei-lee.me/posts/random-thoughts/2026/12/2026-annual-review/) (Published: 2 days ago)
+* [孤獨一人的聖誕節](https://blog.wei-lee.me/posts/random-thoughts/2026/12/christmas-alone/) (Published: 5 days ago)
+* [自由溫室](https://blog.wei-lee.me/posts/random-thoughts/2026/12/liberbox-coffee/) (Published: 5 days ago)
+* [不必獨自面對相同的困難：OCF 與 PyCon Taiwan](https://blog.wei-lee.me/posts/tech/2026/12/ocf-and-pycon-taiwan/) (Published: 6 days ago)
+* [那伊豆大島呢？](https://blog.wei-lee.me/posts/random-thoughts/2026/12/til-izu-oshima/) (Published: 2 weeks ago)
 
 ### Those things no one cares about
  
- * [最近走過的幾個聖地，2026 年冬](https://travlog.wei-lee.me/posts/travel/2026/12/pilgrimage-map-update-2026-winter) (Published: 5 days ago)
+ * [最近走過的幾個聖地，2026 年冬](https://travlog.wei-lee.me/posts/travel/2026/12/pilgrimage-map-update-2026-winter) (Published: 6 days ago)
  * [Merry Christmas](https://travlog.wei-lee.me/posts/review/2026/12/merry-christmas) (Published: 1 week ago)
  * [Ha Noi Pho](https://travlog.wei-lee.me/posts/review/2026/12/ha-noi-pho-glasgow) (Published: 2 weeks ago)
  * [2026 去過的幾間電影院](https://travlog.wei-lee.me/posts/review/2026/12/theaters-update-2026) (Published: 3 weeks ago)
- * [2026 Spotify 年度回顧](https://travlog.wei-lee.me/posts/review/2026/12/2026-spotify-wrapped) (Published: 4 weeks ago)
+ * [2026 Spotify 年度回顧](https://travlog.wei-lee.me/posts/review/2026/12/2026-spotify-wrapped) (Published: 1 month ago)
 
 ## 🖥️ Recently working on
 
